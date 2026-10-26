@@ -23,155 +23,118 @@
 #   tags [rtl,pd,asic,verif,arch,eda,papers], tentative (optional bool).
 # =============================================================================
 
-refreshed: "2026-10-19"
-this_week: "2026-10-19"
+refreshed: "2026-10-26"
+this_week: "2026-10-26"
 
 events:
-  # --- Week of Oct 19, 2026  (current) ------------
-  - name: Arm Create
-    date: '2026-10-19'
-    week_of: '2026-10-19'
-    date_display: Oct 19, 2026 · San Jose, CA
-    mode: local
-    location: The Tech Interactive, San Jose, CA
-    url: https://developer.arm.com/events
-    desc: Free, hands-on Arm developer event with technical sessions and live demos on PyTorch, ExecuTorch,
-      agentic AI, and edge and physical AI.
-    tags:
-    - arch
-    - asic
-
-  - name: PECC Summit 2026 (Optica + APC Photonic-Enabled Cloud Computing Summit)
-    date: '2026-10-20'
-    week_of: '2026-10-19'
-    date_display: Oct 20 to 21, 2026 · Sunnyvale, CA
-    mode: local
-    location: HPE Aspiration Dome, Sunnyvale, CA
-    url: https://www.optica.org/events/industry_events/2026/pecc_summit_optica_apc_photonic_enabled_cloud_computing_summit/
-    desc: Industry summit on photonics for AI data centers, covering optical interconnects, co-packaged
-      optics, and silicon photonics manufacturing at scale.
-    tags:
-    - eda
-    - arch
-
-  - name: 'CadenceCONNECT: Jasper User Group 2026'
-    date: '2026-10-21'
-    week_of: '2026-10-19'
-    date_display: Oct 21 to 22, 2026 · San Jose, CA
-    mode: local
-    location: Cadence Design Systems HQ, San Jose, CA
-    url: https://www.cvent.com/c/abstracts/1cfdcbc3-530c-40a6-8780-d47e32e752f1
-    desc: Annual technical conference on Cadence Jasper formal verification, covering agentic AI in formal,
-      RISC-V verification, and protocol proofs.
-    tags:
-    - verif
-    - eda
-
-  - name: OktoberTech Silicon Valley 2026
-    date: '2026-10-22'
-    week_of: '2026-10-19'
-    date_display: Oct 22, 2026 · Mountain View, CA
-    mode: local
-    location: Computer History Museum, Mountain View, CA
-    url: https://www.infineon.com/event/oktobertech/oktobertech-silicon-valley
-    desc: Infineon's tenth anniversary Silicon Valley technology showcase on emerging semiconductor trends
-      and new product demos for customers and partners.
-    tags:
-    - asic
-    - arch
-
-  - name: Rambus Design Summit 2026
-    date: '2026-10-22'
-    week_of: '2026-10-19'
-    date_display: Oct 22, 2026 · online
+  # --- Week of Oct 26, 2026  (current) ------------
+  - name: The Bridge to Scale for AI and HPC Applications
+    date: '2026-10-28'
+    week_of: '2026-10-26'
+    date_display: Oct 28, 2026 · online
     mode: online
     location: Online
-    url: https://www.rambus.com/rambus-design-summit/
-    desc: Virtual Rambus summit on enabling agentic AI through memory, interconnect, and security solutions
-      for autonomous intelligence infrastructure.
+    url: https://webinars.sw.siemens.com/en-US/the-bridge-to-scale-ai-hpc-applications/
+    desc: Siemens EDA and Intel Foundry webinar on embedded silicon bridge packaging technology for scaling
+      AI and HPC chips.
     tags:
-    - arch
+    - pd
     - asic
+    - eda
 
-  - name: CASPA 35th Annual Conference and Dinner Banquet
-    date: '2026-10-23'
-    week_of: '2026-10-19'
-    date_display: Oct 23 to 24, 2026 · Santa Clara, CA
-    mode: local
-    location: Santa Clara Convention Center, Santa Clara, CA
-    url: https://caspa.com/acdb-2026-announcement/
-    desc: Chinese American Semiconductor Professional Association's flagship summit on advanced silicon,
-      intelligent systems, and AI infrastructure.
-    tags:
-    - arch
-    - asic
-
-  - name: 'IEEE SSCS Women in Circuits Retreat: Stories as Bridges in Networking'
-    date: '2026-10-23'
-    week_of: '2026-10-19'
-    date_display: Oct 23, 2026 · online
-    mode: online
-    location: Online
-    url: https://sscs.ieee.org/events/
-    desc: IEEE Solid-State Circuits Society webinar on storytelling and networking skills, part of the Women
-      in Circuits retreat series.
-    tags:
-    - arch
-
-  # --- Week of Oct 26, 2026 ------------
-  - name: 'Aldec Webinar: Practical LLM Techniques for FPGA Functional Verification'
+  - name: 'ChipAgents: Unveiling IC-star'
     date: '2026-10-29'
     week_of: '2026-10-26'
     date_display: Oct 29, 2026 · online
     mode: online
     location: Online
-    url: https://www.aldec.com/en/company/events
-    desc: Aldec webinar on applying large language model techniques to accelerate FPGA functional verification
-      workflows.
-    tags:
-    - verif
-    - eda
-
-  - name: 'ChipAgents Webinar: Unveiling IC-star, Full-Flow Autonomy from Digital to Analog'
-    date: '2026-10-29'
-    week_of: '2026-10-26'
-    date_display: Oct 29, 2026 · online
-    mode: online
-    location: Online
-    url: https://chipagents.ai/events/ic-star-webinar-2026
-    desc: Webinar presented with IEEE Spectrum unveiling IC-star, an agentic AI engine for autonomous chip
-      design workflows from digital through analog and 3D ICs.
+    url: https://event.on24.com/wcc/r/5507421/A45CEFBA43BC7B2A43F265520AFDBA32
+    desc: Webinar on an AI-driven chip design execution engine spanning digital, analog, and 3D-IC flows,
+      with a customer case study.
     tags:
     - asic
+    - verif
     - eda
     - pd
 
-  - name: 'IEEE SSCS Technical Webinar: Integrated Circuits for BMS Applications'
-    date: '2026-10-30'
+  - name: Debug Failing Constraints Live in Questa
+    date: '2026-10-29'
     week_of: '2026-10-26'
-    date_display: Oct 30, 2026 · online
+    date_display: Oct 29, 2026 · online
     mode: online
     location: Online
-    url: https://sscs.ieee.org/events/
-    desc: IEEE Solid-State Circuits Society technical webinar by Thierry Cassagnes on integrated circuit
-      design for battery management system applications.
+    url: https://webinar.customer.sw.siemens.com/webinar/register?eid=5461289
+    desc: Siemens EDA live demo on debugging and fixing randomization constraint failures in the Questa
+      verification platform.
     tags:
-    - asic
-    - arch
+    - verif
+    - eda
 
-  - name: 'IEEE SSCS Women in Circuits Retreat: Crack the Code, Get Your Next Promotion'
-    date: '2026-10-30'
+  - name: From Standard Cells to Strategic Advantage
+    date: '2026-10-29'
     week_of: '2026-10-26'
-    date_display: Oct 30, 2026 · online
+    date_display: Oct 29, 2026 · online
     mode: online
     location: Online
-    url: https://sscs.ieee.org/events/
-    desc: IEEE Solid-State Circuits Society career development webinar on promotion strategies, part of
-      the Women in Circuits retreat series.
+    url: https://silvaco.com/webinar/from-standard-cells-to-strategic-advantage-building-differentiated-ppa-value/
+    desc: Silvaco webinar on using standard cell library strategy to build differentiated power, performance,
+      and area value.
+    tags:
+    - pd
+    - asic
+    - eda
+
+  - name: Synergizing Semiconductors, AI and Energy for the Planet
+    date: '2026-10-29'
+    week_of: '2026-10-26'
+    date_display: Oct 29, 2026 · Stanford, CA
+    mode: local
+    location: STLC 114, Stanford University, Stanford, CA
+    url: https://systemx.stanford.edu/events/seminars/synergizing-semiconductors-ai-energy-planet-global-strategic-imperative
+    desc: Stanford SystemX seminar with Dr. Pushkar Apte of SEMI on the strategic intersection of semiconductors,
+      AI, and energy.
     tags:
     - arch
+    - eda
 
   # --- Week of Nov 02, 2026 ------------
+  - name: 'From Wafer to Chip: The Basics of Semiconductor Manufacturing'
+    date: '2026-11-02'
+    week_of: '2026-11-02'
+    date_display: Nov 02, 2026 · online
+    mode: online
+    location: Online
+    url: https://www.semi.org/en/expositions-events/calendar
+    desc: SEMI webinar walking through the fundamentals of semiconductor wafer fabrication and chip manufacturing.
+    tags:
+    - eda
+
+  - name: Maximizing Performance of Power Electronics by Minimizing Magnetic Energy Storage
+    date: '2026-11-04'
+    week_of: '2026-11-02'
+    date_display: Nov 04, 2026 · San Jose, CA
+    mode: local
+    location: Murata Electronics, San Jose, CA
+    url: https://ieeescv.org/event/maximizing-performance-of-power-electronics-by-minimizing-magnetic-energy-storage/
+    desc: IEEE Santa Clara Valley section talk on power electronics circuit design and minimizing magnetic
+      energy storage.
+    tags:
+    - pd
+    - arch
+
+  - name: Full-Chip Curvilinear Patterning
+    date: '2026-11-05'
+    week_of: '2026-11-02'
+    date_display: Nov 05, 2026 · online
+    mode: online
+    location: Online
+    url: https://silvaco.com/webinar/full-chip-curvilinear-patterning-from-design-stage-exploration-to-process-variation-analysis/
+    desc: Silvaco webinar on curvilinear mask patterning flows for full-chip design exploration and process
+      variation analysis.
+    tags:
+    - pd
+    - eda
+
   - name: SEMI Silicon Valley Breakfast Forum
     date: '2026-11-05'
     week_of: '2026-11-02'
@@ -179,131 +142,185 @@ events:
     mode: local
     location: SEMI Headquarters, Milpitas, CA
     url: https://www.semi.org/en/event/silicon-valley-breakfast-forum
-    desc: SEMI forum on building sustainable data center and AI-era infrastructure, covering power, materials,
-      and supply chain resilience for chipmakers.
+    desc: SEMI's semi-annual industry breakfast forum covering AI-era data center growth and semiconductor
+      supply chain trends.
     tags:
     - arch
-    - asic
+    - eda
 
-  - name: ICCAD 2026 (IEEE/ACM International Conference on Computer-Aided Design)
+  - name: ICCAD 2026
     date: '2026-11-08'
     week_of: '2026-11-02'
-    date_display: Nov 08 to 12, 2026 · San Jose, CA
+    date_display: Nov 08-12, 2026 · San Jose, CA
     mode: local
     location: San Jose Marriott, San Jose, CA
     url: https://iccad.com/2026
-    desc: The premier IEEE/ACM conference on electronic design automation, covering the full spectrum of
-      computer-aided design research and innovation.
+    desc: The IEEE/ACM International Conference on Computer-Aided Design, a premier research venue for EDA
+      algorithms across synthesis, verification, and physical design.
     tags:
     - eda
-    - asic
+    - pd
+    - verif
+    - arch
     - papers
+    - asic
 
   # --- Week of Nov 09, 2026 ------------
-  - name: 'GSA: 2026 WISH Conference'
+  - name: Stanford SystemX 2026 Fall Conference
+    date: '2026-11-09'
+    week_of: '2026-11-09'
+    date_display: Nov 09-10, 2026 · Stanford, CA
+    mode: local
+    location: Arrillaga Alumni Center, Stanford University, Stanford, CA
+    url: https://systemx.stanford.edu/events/annual-conference/systemx-2026-fall-conference-november-9-10-2026
+    desc: Two-day Stanford conference on design productivity and computation, with keynotes from Siemens
+      EDA's CTO and Stanford faculty.
+    tags:
+    - eda
+    - arch
+    - pd
+    - papers
+
+  - name: 'Beyond the Numbers: What the 2026 Functional Verification Study Reveals'
+    date: '2026-11-10'
+    week_of: '2026-11-09'
+    date_display: Nov 10, 2026 · online
+    mode: online
+    location: Online
+    url: https://event.on24.com/wcc/r/5524282/8A3264F725DF24067489E892EFB85C28
+    desc: Harry Foster presents findings from the Siemens and Wilson Research Group 2026 Functional Verification
+      Study.
+    tags:
+    - verif
+    - papers
+    - eda
+
+  - name: GSA 2026 WISH Conference
     date: '2026-11-10'
     week_of: '2026-11-09'
     date_display: Nov 10, 2026 · Santa Clara, CA
     mode: local
     location: Santa Clara Convention Center, Santa Clara, CA
     url: https://www.gsaglobal.org/events/event/2026-wish-conference/
-    desc: Global Semiconductor Alliance's Women in Semiconductor Hardware conference for industry leaders,
-      featuring panels from Qualcomm, Coherent, Marvell, and AMD.
+    desc: GSA's Women in Semiconductor Hardware conference with technical and leadership sessions including
+      AI in hardware and test and validation.
     tags:
     - arch
+    - verif
 
-  - name: 'Siemens EDA Webinar: Turning Shift-Left from Slogan to Reality'
+  - name: Turning Shift-Left from Slogan to Reality
     date: '2026-11-10'
     week_of: '2026-11-09'
     date_display: Nov 10, 2026 · online
     mode: online
     location: Online
-    url: https://www.siemens.com/en-us/products/ic/catapult-high-level-synthesis/events/
-    desc: Siemens EDA webinar on how SystemC models built with the open-source Matchlib library and synthesized
-      with Catapult HLS close the gap between early design needs and late-arriving RTL.
+    url: https://event.on24.com/wcc/r/5518144/FD6B98F29CFFCE6332574C62DE124456
+    desc: Siemens EDA webinar on using SystemC and HLS-driven RTL synthesis to move verification earlier
+      in the design flow.
     tags:
     - rtl
-    - eda
-
-  - name: 'Verification Academy Webinar: Beyond the Numbers, What the 2026 Functional Verification Study
-      Reveals'
-    date: '2026-11-10'
-    week_of: '2026-11-09'
-    date_display: Nov 10, 2026 · online
-    mode: online
-    location: Online
-    url: https://verificationacademy.com/
-    desc: Harry Foster presents findings from the 2026 Functional Verification Study on design complexity,
-      declining first-silicon success, and the growing role of AI and formal verification.
-    tags:
     - verif
+    - asic
     - eda
 
   # --- Week of Nov 16, 2026 ------------
-  - name: 'IEEE CASS-Wide Webinar: Domain Specific Accelerator Architectures'
+  - name: Tower Semiconductor Technical Global Symposium 2026
     date: '2026-11-17'
     week_of: '2026-11-16'
-    date_display: Nov 17, 2026 · online
-    mode: online
-    location: Online
-    url: https://ieee-cas.org/society-involvement/cass-wide-webinar-program
-    desc: IEEE Circuits and Systems Society webinar on domain-specific accelerator architectures for signal
-      processing, communications, and machine learning.
-    tags:
-    - arch
-
-  - name: 2026 SIA Awards Dinner
-    date: '2026-11-19'
-    week_of: '2026-11-16'
-    date_display: Nov 19, 2026 · San Jose, CA
+    date_display: Nov 17, 2026 · Santa Clara, CA
     mode: local
-    location: Signia by Hilton San Jose, San Jose, CA
-    url: https://www.semiconductors.org/events/2026-sia-awards-dinner/
-    desc: Semiconductor Industry Association's annual awards dinner recognizing leadership and innovation
-      across the US chip industry.
+    location: Hyatt Regency Santa Clara, Santa Clara, CA
+    url: https://towersemi.com/news-events/events/
+    desc: Tower Semiconductor's customer and partner symposium showcasing its specialty process technology
+      roadmap for AI and connectivity.
     tags:
     - asic
-    - arch
+    - pd
 
-  - name: 'Siemens EDA Logic Verification Seminar: Questa Lint for Early RTL Quality'
-    date: '2026-11-19'
+  - name: Virtual Mask Solutions Seminar 2026
+    date: '2026-11-17'
     week_of: '2026-11-16'
-    date_display: Nov 19, 2026 · online
+    date_display: Nov 17-18, 2026 · online
     mode: online
     location: Online
-    url: https://www.siemens.com/en-us/events/eda/
-    desc: Siemens EDA seminar introducing Questa Lint features and demonstrations for catching RTL syntax,
-      semantic, and structural quality issues early.
+    url: https://www.synopsys.com/events/virtual-mask-solutions-seminar-2026.html
+    desc: Synopsys virtual seminar on GPU-accelerated computational lithography and AI-driven mask synthesis
+      workflows.
     tags:
-    - rtl
-    - verif
+    - pd
     - eda
 
   # --- Week of Nov 23, 2026 ------------
-  - name: 'IEEE SSCS Technical Webinar: Designing Intelligent Neural Interface SoCs'
+  - name: Designing Intelligent Neural Interface SoCs
     date: '2026-11-23'
     week_of: '2026-11-23'
     date_display: Nov 23, 2026 · online
     mode: online
     location: Online
     url: https://sscs.ieee.org/events/
-    desc: Mahsa Shoaran presents an IEEE Solid-State Circuits Society webinar on AI-embedded neural interface
-      SoCs for brain-computer interface applications.
+    desc: IEEE Solid-State Circuits Society webinar by Mahsa Shoaran on AI-embedded neural interface SoC
+      design.
     tags:
-    - asic
     - arch
+    - asic
+    - papers
+
+  # --- Week of Nov 30, 2026 ------------
+  - name: Chiplet-to-Chiplet Design with UCIe
+    date: '2026-12-02'
+    week_of: '2026-11-30'
+    date_display: Dec 02, 2026 · online
+    mode: online
+    location: Online
+    url: https://webinars.sw.siemens.com/en-US/chiplet-to-chiplet-design-with-ucie/
+    desc: Siemens EDA webinar on signal integrity, PPA, and shift-left analysis for UCIe-based chiplet-to-chiplet
+      connectivity.
+    tags:
+    - pd
+    - asic
+    - eda
+    - arch
+
+  - name: Pursuing a Moore's Law for Power Electronics
+    date: '2026-12-02'
+    week_of: '2026-11-30'
+    date_display: Dec 02, 2026 · Berkeley, CA
+    mode: local
+    location: Gateway 1220, UC Berkeley, Berkeley, CA
+    url: https://eecs.berkeley.edu/research/colloquium/pursuing-a-moores-law-for-power-electronics/
+    desc: Berkeley EECS colloquium talk by Professor Jessica Boles on scaling trends for power semiconductor
+      devices.
+    tags:
+    - pd
+    - arch
+
+  # --- Week of Dec 07, 2026 ------------
+  - name: IEDM 2026
+    date: '2026-12-12'
+    week_of: '2026-12-07'
+    date_display: Dec 12-16, 2026 · San Francisco, CA
+    mode: local
+    location: Hilton San Francisco Union Square, San Francisco, CA
+    url: https://ieee-iedm.org/
+    desc: The IEEE International Electron Devices Meeting, the flagship conference on semiconductor device
+      technology and process modeling.
+    tags:
+    - papers
+    - arch
+    - pd
 
   # --- Week of Feb 08, 2027 ------------
   - name: ISSCC 2027
     date: '2027-02-14'
     week_of: '2027-02-08'
-    date_display: Feb 14 to 18, 2027 · San Francisco, CA
+    date_display: Feb 14-18, 2027 · San Francisco, CA
     mode: local
     location: San Francisco Marriott Marquis, San Francisco, CA
     url: https://www.isscc.org/
-    desc: The IEEE International Solid-State Circuits Conference, the premier forum for presenting advances
-      in solid-state and integrated-circuit design.
+    desc: The International Solid-State Circuits Conference, the leading venue for new chip and circuit
+      design papers.
     tags:
+    - asic
     - papers
     - arch
 
@@ -311,45 +328,62 @@ events:
   - name: RISC-V Summit North America 2027
     date: '2027-02-16'
     week_of: '2027-02-15'
-    date_display: Feb 16 to 18, 2027 · San Francisco, CA
+    date_display: Feb 16-18, 2027 · San Francisco, CA
     mode: local
     location: Hyatt Regency Embarcadero, San Francisco, CA
     url: https://riscvnasummit.com/2027
-    desc: RISC-V International's flagship North America event covering the open ISA ecosystem from IP cores
-      to silicon and software.
+    desc: RISC-V International's flagship North America summit covering the open ISA, core implementations,
+      and ecosystem tooling.
     tags:
     - arch
-    - rtl
     - asic
+    - papers
 
   # --- Week of Mar 01, 2027 ------------
-  - name: DVCon US 2027
+  - name: DVCon U.S. 2027
     date: '2027-03-01'
     week_of: '2027-03-01'
-    date_display: Mar 01 to 04, 2027 · Santa Clara, CA
+    date_display: Mar 01-04, 2027 · Santa Clara, CA
     mode: local
     location: Hyatt Regency Santa Clara, Santa Clara, CA
-    url: https://dvcon.org/
-    desc: The premier conference on languages, tools, and methodologies for RTL design and functional verification
-      of chips and electronic systems.
+    url: https://dvcon.org
+    desc: The Design and Verification Conference, focused on RTL design and functional verification methodologies
+      like UVM and formal.
     tags:
     - rtl
     - verif
     - eda
+    - papers
 
   # --- Week of Jul 05, 2027 ------------
-  - name: DAC 2027 (64th Design Automation Conference)
+  - name: DAC 2027
     date: '2027-07-11'
     week_of: '2027-07-05'
-    date_display: Jul 11 to 14, 2027 · San Jose, CA
+    date_display: Jul 11-14, 2027 · San Jose, CA
     mode: local
     location: San Jose Convention Center, San Jose, CA
     url: https://dac.com/2027
-    desc: A major chips-to-systems conference covering EDA, IP, design, and verification for electronic
-      systems.
+    desc: The Design Automation Conference, the largest EDA and systems-design event spanning RTL, verification,
+      and physical design.
     tags:
-    - eda
-    - pd
     - rtl
+    - pd
+    - eda
     - verif
     - papers
+
+  # --- Week of Aug 16, 2027 ------------
+  - name: Hot Chips 2027
+    date: '2027-08-22'
+    week_of: '2027-08-16'
+    date_display: Aug 22-24, 2027 · Stanford, CA
+    mode: local
+    location: Stanford University, Stanford, CA
+    url: https://hotchips.org/
+    desc: The annual Hot Chips symposium on high-performance processor and system architecture; official
+      2027 dates not yet confirmed.
+    tags:
+    - arch
+    - asic
+    - papers
+    tentative: true
