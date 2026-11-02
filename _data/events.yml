@@ -23,81 +23,11 @@
 #   tags [rtl,pd,asic,verif,arch,eda,papers], tentative (optional bool).
 # =============================================================================
 
-refreshed: "2026-10-26"
-this_week: "2026-10-26"
+refreshed: "2026-11-02"
+this_week: "2026-11-02"
 
 events:
-  # --- Week of Oct 26, 2026  (current) ------------
-  - name: The Bridge to Scale for AI and HPC Applications
-    date: '2026-10-28'
-    week_of: '2026-10-26'
-    date_display: Oct 28, 2026 · online
-    mode: online
-    location: Online
-    url: https://webinars.sw.siemens.com/en-US/the-bridge-to-scale-ai-hpc-applications/
-    desc: Siemens EDA and Intel Foundry webinar on embedded silicon bridge packaging technology for scaling
-      AI and HPC chips.
-    tags:
-    - pd
-    - asic
-    - eda
-
-  - name: 'ChipAgents: Unveiling IC-star'
-    date: '2026-10-29'
-    week_of: '2026-10-26'
-    date_display: Oct 29, 2026 · online
-    mode: online
-    location: Online
-    url: https://event.on24.com/wcc/r/5507421/A45CEFBA43BC7B2A43F265520AFDBA32
-    desc: Webinar on an AI-driven chip design execution engine spanning digital, analog, and 3D-IC flows,
-      with a customer case study.
-    tags:
-    - asic
-    - verif
-    - eda
-    - pd
-
-  - name: Debug Failing Constraints Live in Questa
-    date: '2026-10-29'
-    week_of: '2026-10-26'
-    date_display: Oct 29, 2026 · online
-    mode: online
-    location: Online
-    url: https://webinar.customer.sw.siemens.com/webinar/register?eid=5461289
-    desc: Siemens EDA live demo on debugging and fixing randomization constraint failures in the Questa
-      verification platform.
-    tags:
-    - verif
-    - eda
-
-  - name: From Standard Cells to Strategic Advantage
-    date: '2026-10-29'
-    week_of: '2026-10-26'
-    date_display: Oct 29, 2026 · online
-    mode: online
-    location: Online
-    url: https://silvaco.com/webinar/from-standard-cells-to-strategic-advantage-building-differentiated-ppa-value/
-    desc: Silvaco webinar on using standard cell library strategy to build differentiated power, performance,
-      and area value.
-    tags:
-    - pd
-    - asic
-    - eda
-
-  - name: Synergizing Semiconductors, AI and Energy for the Planet
-    date: '2026-10-29'
-    week_of: '2026-10-26'
-    date_display: Oct 29, 2026 · Stanford, CA
-    mode: local
-    location: STLC 114, Stanford University, Stanford, CA
-    url: https://systemx.stanford.edu/events/seminars/synergizing-semiconductors-ai-energy-planet-global-strategic-imperative
-    desc: Stanford SystemX seminar with Dr. Pushkar Apte of SEMI on the strategic intersection of semiconductors,
-      AI, and energy.
-    tags:
-    - arch
-    - eda
-
-  # --- Week of Nov 02, 2026 ------------
+  # --- Week of Nov 02, 2026  (current) ------------
   - name: 'From Wafer to Chip: The Basics of Semiconductor Manufacturing'
     date: '2026-11-02'
     week_of: '2026-11-02'
@@ -181,6 +111,20 @@ events:
     - pd
     - papers
 
+  - name: 'AI-Driven IC Manufacturing: From Physical AI to Virtual Fab'
+    date: '2026-11-10'
+    week_of: '2026-11-09'
+    date_display: Nov 10, 2026 · online
+    mode: online
+    location: Online
+    url: https://eds.ieee.org/education/webinars
+    desc: IEEE Electron Devices Society webinar by Dr. Cheng Zhuo on AI-driven IC manufacturing and virtual
+      fab modeling.
+    tags:
+    - pd
+    - arch
+    - eda
+
   - name: 'Beyond the Numbers: What the 2026 Functional Verification Study Reveals'
     date: '2026-11-10'
     week_of: '2026-11-09'
@@ -250,6 +194,18 @@ events:
     - pd
     - eda
 
+  - name: 'SubFAB 101: Foundations of Semiconductor Support Facilities'
+    date: '2026-11-18'
+    week_of: '2026-11-16'
+    date_display: Nov 18, 2026 · online
+    mode: online
+    location: Online
+    url: https://www.semi.org/en/event/subfab-101-foundations-semiconductor-support-facilities-asia
+    desc: SEMI virtual course on the fundamentals of semiconductor fab support facilities, covering preventive
+      maintenance, automation, and digital twins.
+    tags:
+    - pd
+
   # --- Week of Nov 23, 2026 ------------
   - name: Designing Intelligent Neural Interface SoCs
     date: '2026-11-23'
@@ -265,7 +221,45 @@ events:
     - asic
     - papers
 
+  - name: Designing with AMD Kria SOMs
+    date: '2026-11-24'
+    week_of: '2026-11-23'
+    date_display: Nov 24, 2026 · online
+    mode: online
+    location: Online
+    url: https://www.doulos.com/webinars/
+    desc: Doulos live webinar on designing with AMD Kria system-on-modules using Vivado and Vitis.
+    tags:
+    - rtl
+    - asic
+
+  - name: Hitex RISC-V Knowledge Lab 2026
+    date: '2026-11-26'
+    week_of: '2026-11-23'
+    date_display: Nov 26, 2026 · online
+    mode: online
+    location: Online
+    url: https://www2.hitex.com/risc-v-knowledge-lab-2026
+    desc: Hitex's RISC-V Knowledge Lab, a compact series of expert talks on RISC-V migration, debugging,
+      and automotive compute with Infineon and PLS.
+    tags:
+    - rtl
+    - arch
+
   # --- Week of Nov 30, 2026 ------------
+  - name: Understanding Random Stability in SystemVerilog and UVM
+    date: '2026-12-01'
+    week_of: '2026-11-30'
+    date_display: Dec 01, 2026 · online
+    mode: online
+    location: Online
+    url: https://www.doulos.com/webinars/
+    desc: Doulos live webinar on random stability concepts in SystemVerilog and the Universal Verification
+      Methodology.
+    tags:
+    - verif
+    - rtl
+
   - name: Chiplet-to-Chiplet Design with UCIe
     date: '2026-12-02'
     week_of: '2026-11-30'
@@ -294,7 +288,31 @@ events:
     - pd
     - arch
 
+  - name: SMTA Silicon Valley Expo & Tech Forum
+    date: '2026-12-03'
+    week_of: '2026-11-30'
+    date_display: Dec 03, 2026 · Fremont, CA
+    mode: local
+    location: Fremont Marriott Silicon Valley, Fremont, CA
+    url: https://smta.org/event/siliconvalley2026
+    desc: SMTA's Silicon Valley trade show and technical forum on electronics assembly, packaging, and manufacturing.
+    tags:
+    - pd
+    - asic
+
   # --- Week of Dec 07, 2026 ------------
+  - name: GSA 2026 Annual Awards Celebration
+    date: '2026-12-10'
+    week_of: '2026-12-07'
+    date_display: Dec 10, 2026 · Santa Clara, CA
+    mode: local
+    location: Santa Clara Convention Center, Santa Clara, CA
+    url: https://www.gsaglobal.org/events/event/2026-awd/
+    desc: GSA's annual awards celebration honoring semiconductor industry leadership and innovation, with
+      1,600+ attendees in Santa Clara.
+    tags:
+    - arch
+
   - name: IEDM 2026
     date: '2026-12-12'
     week_of: '2026-12-07'
