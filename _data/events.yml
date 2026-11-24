@@ -23,91 +23,11 @@
 #   tags [rtl,pd,asic,verif,arch,eda,papers], tentative (optional bool).
 # =============================================================================
 
-refreshed: "2026-11-16"
-this_week: "2026-11-16"
+refreshed: "2026-11-23"
+this_week: "2026-11-23"
 
 events:
-  # --- Week of Nov 16, 2026  (current) ------------
-  - name: Tower Semiconductor Technical Global Symposium 2026
-    date: '2026-11-17'
-    week_of: '2026-11-16'
-    date_display: Nov 17, 2026 · Santa Clara, CA
-    mode: local
-    location: Hyatt Regency Santa Clara, Santa Clara, CA
-    url: https://towersemi.com/news-events/events/
-    desc: Tower Semiconductor's customer and partner symposium showcasing its specialty process
-      technology roadmap for AI and connectivity.
-    tags:
-    - asic
-    - pd
-
-  - name: 'Cadence and IEEE MTT-S Webinar: Beyond Automation, The Emerging Role of AI in RF and
-      Microwave Design'
-    date: '2026-11-17'
-    week_of: '2026-11-16'
-    date_display: Nov 17, 2026 · online
-    mode: online
-    location: Online
-    url: https://mtt.org/event_calendar/beyond-automation-the-emerging-role-of-ai-in-rf-and-microwave-design/
-    desc: Cadence distinguished engineer Michael Thompson discusses how agentic AI and unified data
-      workflows are reshaping RF and microwave circuit design.
-    tags:
-    - eda
-    - asic
-
-  - name: 'CadenceTECHTALK: Introducing eUSB2v2'
-    date: '2026-11-17'
-    week_of: '2026-11-16'
-    date_display: Nov 17, 2026 · online
-    mode: online
-    location: Online
-    url: https://www.cadence.com/en_US/home/company/events.html
-    desc: Cadence technical webinar on eUSB2v2 interface IP, covering PHY and controller design for
-      edge AI and AI PC platforms.
-    tags:
-    - asic
-    - eda
-
-  - name: Virtual Mask Solutions Seminar 2026
-    date: '2026-11-17'
-    week_of: '2026-11-16'
-    date_display: Nov 17-18, 2026 · online
-    mode: online
-    location: Online
-    url: https://www.synopsys.com/events/virtual-mask-solutions-seminar-2026.html
-    desc: Synopsys virtual seminar on GPU-accelerated computational lithography, inverse lithography
-      technology, and AI-driven mask synthesis workflows.
-    tags:
-    - pd
-    - eda
-
-  - name: RISC-V ChampionCHIP eXperience Community Challenge
-    date: '2026-11-18'
-    week_of: '2026-11-16'
-    date_display: Nov 18, 2026 · online
-    mode: online
-    location: Online
-    url: https://community.riscv.org/events/details/risc-v-international-risc-v-academy-presents-community-challenge-championchip-experience-risc-v-edition/
-    desc: RISC-V International's hands-on community challenge where participants design a RISC-V
-      processor in Verilog RTL and carry it through physical design to GDSII on a 130nm process.
-    tags:
-    - rtl
-    - pd
-    - arch
-
-  - name: 2026 SIA Board of Directors Meeting & Annual Awards Dinner
-    date: '2026-11-19'
-    week_of: '2026-11-16'
-    date_display: Nov 19, 2026 · San Jose, CA
-    mode: local
-    location: Signia by Hilton San Jose, San Jose, CA
-    url: https://www.semiconductors.org/2026-sia-board-of-directors-meeting-annual-awards-dinner/
-    desc: Semiconductor Industry Association's annual awards dinner in San Jose, featuring a keynote
-      with AMD CEO Lisa Su and the Robert N. Noyce Award presentation to Apple's Tim Cook.
-    tags:
-    - asic
-
-  # --- Week of Nov 23, 2026 ------------
+  # --- Week of Nov 23, 2026  (current) ------------
   - name: 'IEEE SSCS Technical Webinar: Designing Intelligent Neural Interface SoCs'
     date: '2026-11-23'
     week_of: '2026-11-23'
@@ -115,8 +35,8 @@ events:
     mode: online
     location: Online
     url: https://sscs.ieee.org/event/designing-intelligent-neural-interface-socs-mahsa-shoaran-sscs-november-technical-webinar/
-    desc: Mahsa Shoaran presents an IEEE Solid-State Circuits Society webinar on AI-embedded neural
-      interface SoC design for brain-computer interface applications.
+    desc: Mahsa Shoaran of EPFL presents an IEEE Solid-State Circuits Society webinar on AI-embedded
+      neural interface SoC design for brain-computer interface applications.
     tags:
     - arch
     - asic
@@ -141,9 +61,9 @@ events:
     date_display: Nov 24, 2026 · online
     mode: online
     location: Online
-    url: https://webinar.customer.sw.siemens.com/webinar/register?eid=5555978&partnerref=website
-    desc: Siemens EDA webinar on using Coverage Analyzer to prioritize high-impact coverage bins and
-      speed up functional verification closure.
+    url: https://www.siemens.com/en-us/events/eda/
+    desc: Siemens EDA customer webinar on using Coverage Analyzer to prioritize high-impact coverage
+      bins and speed up functional verification closure.
     tags:
     - verif
     - eda
@@ -174,6 +94,18 @@ events:
     tags:
     - verif
     - rtl
+
+  - name: 'ChipAgents Webinar: Accelerate Analog Design with Flexible, AI-Native Workflows'
+    date: '2026-12-01'
+    week_of: '2026-11-30'
+    date_display: Dec 01, 2026 · online
+    mode: online
+    location: Online
+    url: https://chipagents.ai/events/analog-design-webinar-2026
+    desc: ChipAgents and EE Times webinar on using agentic AI workflows to accelerate analog IC design.
+    tags:
+    - asic
+    - eda
 
   - name: Chiplet-to-Chiplet Design with UCIe
     date: '2026-12-02'
@@ -245,6 +177,32 @@ events:
     - arch
     - papers
 
+  - name: UVM Advanced Workshop
+    date: '2026-12-08'
+    week_of: '2026-12-07'
+    date_display: Dec 08-09, 2026 · online
+    mode: online
+    location: Online
+    url: https://2rtp.com/workshop/uvm-advanced/
+    desc: Two-day online workshop on advanced UVM techniques for complex SoC and FPGA verification,
+      integrating formal methods into UVM-based testbenches.
+    tags:
+    - verif
+    - rtl
+
+  - name: 'ChipAgents Webinar: How a Multi-Agent Platform Accelerates Functional and Formal Verification'
+    date: '2026-12-08'
+    week_of: '2026-12-07'
+    date_display: Dec 08, 2026 · online
+    mode: online
+    location: Online
+    url: https://chipagents.ai/events
+    desc: ChipAgents webinar sharing real-world lessons from deploying multi-agent AI workflows across
+      simulation-based and formal verification.
+    tags:
+    - verif
+    - eda
+
   - name: GSA 2026 Annual Awards Celebration
     date: '2026-12-10'
     week_of: '2026-12-07'
@@ -256,6 +214,18 @@ events:
       in the chip sector.
     tags:
     - arch
+
+  - name: Become an SVA Expert in One Hour
+    date: '2026-12-11'
+    week_of: '2026-12-07'
+    date_display: Dec 11, 2026 · online
+    mode: online
+    location: Online
+    url: https://www.doulos.com/events/webinars/become-an-sva-expert-in-one-hour/
+    desc: Doulos live webinar by John Aynsley covering the core principles of SystemVerilog Assertions.
+    tags:
+    - verif
+    - rtl
 
   - name: IEDM 2026 Tutorials and Short Courses
     date: '2026-12-12'
@@ -284,6 +254,21 @@ events:
     - papers
     - arch
     - pd
+
+  - name: 'EuroCDP Webinar: Open-Source SoC Design from RTL to GDS'
+    date: '2026-12-17'
+    week_of: '2026-12-14'
+    date_display: Dec 17, 2026 · online
+    mode: online
+    location: Online
+    url: https://eurocdp.eu/training/
+    desc: EuroCDP training session on implementing a complete SoC with a fully open-source EDA toolchain,
+      from RTL through synthesis, place and route, to GDSII.
+    tags:
+    - rtl
+    - pd
+    - eda
+    tentative: true
 
   # --- Week of Feb 01, 2027 ------------
   - name: DesignCon 2027
