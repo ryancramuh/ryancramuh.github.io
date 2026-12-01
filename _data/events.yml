@@ -23,78 +23,11 @@
 #   tags [rtl,pd,asic,verif,arch,eda,papers], tentative (optional bool).
 # =============================================================================
 
-refreshed: "2026-11-23"
-this_week: "2026-11-23"
+refreshed: "2026-11-30"
+this_week: "2026-11-30"
 
 events:
-  # --- Week of Nov 23, 2026  (current) ------------
-  - name: 'IEEE SSCS Technical Webinar: Designing Intelligent Neural Interface SoCs'
-    date: '2026-11-23'
-    week_of: '2026-11-23'
-    date_display: Nov 23, 2026 · online
-    mode: online
-    location: Online
-    url: https://sscs.ieee.org/event/designing-intelligent-neural-interface-socs-mahsa-shoaran-sscs-november-technical-webinar/
-    desc: Mahsa Shoaran of EPFL presents an IEEE Solid-State Circuits Society webinar on AI-embedded
-      neural interface SoC design for brain-computer interface applications.
-    tags:
-    - arch
-    - asic
-    - papers
-
-  - name: 'Doulos Webinar: Designing with AMD Kria SOMs'
-    date: '2026-11-24'
-    week_of: '2026-11-23'
-    date_display: Nov 24, 2026 · online
-    mode: online
-    location: Online
-    url: https://www.doulos.com/events/webinars/designing-with-amd-kria-soms/
-    desc: Doulos live webinar walking through designing with AMD Kria system-on-modules using Vivado
-      and Vitis.
-    tags:
-    - rtl
-    - asic
-
-  - name: 'Siemens EDA Webinar: Coverage Analyzer, Fast Lane to Coverage Closure'
-    date: '2026-11-24'
-    week_of: '2026-11-23'
-    date_display: Nov 24, 2026 · online
-    mode: online
-    location: Online
-    url: https://www.siemens.com/en-us/events/eda/
-    desc: Siemens EDA customer webinar on using Coverage Analyzer to prioritize high-impact coverage
-      bins and speed up functional verification closure.
-    tags:
-    - verif
-    - eda
-
-  - name: Hitex RISC-V Knowledge Lab 2026
-    date: '2026-11-26'
-    week_of: '2026-11-23'
-    date_display: Nov 26, 2026 · online
-    mode: online
-    location: Online
-    url: https://www2.hitex.com/risc-v-knowledge-lab-2026
-    desc: Hitex's RISC-V Knowledge Lab, a compact series of expert talks on RISC-V migration, debugging,
-      and automotive compute with Infineon and PLS.
-    tags:
-    - rtl
-    - arch
-
-  # --- Week of Nov 30, 2026 ------------
-  - name: Understanding Random Stability in SystemVerilog and UVM
-    date: '2026-12-01'
-    week_of: '2026-11-30'
-    date_display: Dec 01, 2026 · online
-    mode: online
-    location: Online
-    url: https://www.doulos.com/events/webinars/understanding-random-stability-in-systemverilog-and-uvm/
-    desc: Doulos live webinar on random stability concepts in SystemVerilog and the Universal Verification
-      Methodology.
-    tags:
-    - verif
-    - rtl
-
+  # --- Week of Nov 30, 2026  (current) ------------
   - name: 'ChipAgents Webinar: Accelerate Analog Design with Flexible, AI-Native Workflows'
     date: '2026-12-01'
     week_of: '2026-11-30'
@@ -107,20 +40,18 @@ events:
     - asic
     - eda
 
-  - name: Chiplet-to-Chiplet Design with UCIe
-    date: '2026-12-02'
+  - name: Understanding Random Stability in SystemVerilog and UVM
+    date: '2026-12-01'
     week_of: '2026-11-30'
-    date_display: Dec 02, 2026 · online
+    date_display: Dec 01, 2026 · online
     mode: online
     location: Online
-    url: https://webinars.sw.siemens.com/en-US/chiplet-to-chiplet-design-with-ucie/
-    desc: Siemens EDA webinar on die-to-die UCIe interface design, covering PPA optimization and
-      shift-left signal integrity analysis for chiplet architectures.
+    url: https://www.doulos.com/events/webinars/understanding-random-stability-in-systemverilog-and-uvm/
+    desc: Doulos live webinar on random stability concepts in SystemVerilog and the Universal Verification
+      Methodology.
     tags:
-    - pd
-    - asic
-    - eda
-    - arch
+    - verif
+    - rtl
 
   - name: Pursuing a Moore's Law for Power Electronics
     date: '2026-12-02'
@@ -135,6 +66,21 @@ events:
     - pd
     - arch
 
+  - name: 'Siemens EDA Webinar: Chiplet-to-Chiplet Design with UCIe'
+    date: '2026-12-02'
+    week_of: '2026-11-30'
+    date_display: Dec 02, 2026 · online
+    mode: online
+    location: Online
+    url: https://webinars.sw.siemens.com/en-US/chiplet-to-chiplet-design-with-ucie/
+    desc: Siemens EDA webinar on die-to-die UCIe interface design, covering PPA optimization and shift-left
+      signal integrity analysis for chiplet architectures.
+    tags:
+    - pd
+    - asic
+    - eda
+    - arch
+
   - name: 'CadenceCONNECT: Conformal AI Technology Day'
     date: '2026-12-03'
     week_of: '2026-11-30'
@@ -142,8 +88,8 @@ events:
     mode: local
     location: Cadence HQ, Big Sur Building 5, San Jose, CA
     url: https://events.cadence.com/event/dca472ee-a43e-4463-bd17-bdd72030696b/MainEventSummary?environment=P2&RefId=eventspage
-    desc: In-person Cadence conference on AI and machine learning applications in logical equivalence
-      checking, automated functional ECOs, and power intent signoff.
+    desc: In-person Cadence conference on AI and machine learning applications in logical equivalence checking,
+      automated functional ECOs, and power intent signoff.
     tags:
     - verif
     - asic
@@ -155,9 +101,9 @@ events:
     date_display: Dec 04, 2026 · Santa Clara, CA
     mode: local
     location: ChipAgents Office, Santa Clara, CA
-    url: https://chipagents.ai/events/chipagents-essentials-training
-    desc: In-person workshop teaching engineers hands-on use of the ChipAgents IC-star platform for
-      accelerating RTL design and verification closure.
+    url: https://chipagents.ai/events/chipagents-essentials-training-december-2026
+    desc: In-person workshop teaching engineers hands-on use of the ChipAgents IC-star platform for accelerating
+      RTL design and verification closure.
     tags:
     - rtl
     - verif
@@ -171,24 +117,11 @@ events:
     mode: online
     location: Online
     url: https://sscs.ieee.org/event/gallium-nitride-the-next-silicon-nadine-collaert-sscs-december-technical-webinar/
-    desc: Imec Fellow Nadine Collaert examines whether gallium nitride can rival silicon for power
-      electronics, RF, and AI data center power delivery.
+    desc: Imec Fellow Nadine Collaert examines whether gallium nitride can rival silicon for power electronics,
+      RF, and AI data center power delivery.
     tags:
     - arch
     - papers
-
-  - name: UVM Advanced Workshop
-    date: '2026-12-08'
-    week_of: '2026-12-07'
-    date_display: Dec 08-09, 2026 · online
-    mode: online
-    location: Online
-    url: https://2rtp.com/workshop/uvm-advanced/
-    desc: Two-day online workshop on advanced UVM techniques for complex SoC and FPGA verification,
-      integrating formal methods into UVM-based testbenches.
-    tags:
-    - verif
-    - rtl
 
   - name: 'ChipAgents Webinar: How a Multi-Agent Platform Accelerates Functional and Formal Verification'
     date: '2026-12-08'
@@ -197,11 +130,24 @@ events:
     mode: online
     location: Online
     url: https://chipagents.ai/events
-    desc: ChipAgents webinar sharing real-world lessons from deploying multi-agent AI workflows across
-      simulation-based and formal verification.
+    desc: ChipAgents webinar sharing real-world lessons from deploying multi-agent AI workflows across simulation-based
+      and formal verification.
     tags:
     - verif
     - eda
+
+  - name: UVM Advanced Workshop
+    date: '2026-12-08'
+    week_of: '2026-12-07'
+    date_display: Dec 08-09, 2026 · online
+    mode: online
+    location: Online
+    url: https://2rtp.com/workshop/uvm-advanced/
+    desc: Two-day online workshop on advanced UVM techniques for complex SoC and FPGA verification, integrating
+      formal methods into UVM-based testbenches.
+    tags:
+    - verif
+    - rtl
 
   - name: GSA 2026 Annual Awards Celebration
     date: '2026-12-10'
@@ -234,8 +180,8 @@ events:
     mode: local
     location: Hilton San Francisco Union Square, San Francisco, CA
     url: https://ieee-iedm.org/
-    desc: The 72nd IEEE International Electron Devices Meeting opens with tutorials and short courses
-      on advanced device and process technology.
+    desc: The 72nd IEEE International Electron Devices Meeting opens with tutorials and short courses on
+      advanced device and process technology.
     tags:
     - pd
     - papers
@@ -248,12 +194,24 @@ events:
     mode: local
     location: Hilton San Francisco Union Square, San Francisco, CA
     url: https://ieee-iedm.org/
-    desc: Main keynote and technical sessions of IEEE IEDM 2026, covering new results in semiconductor
-      devices, process integration, and modeling.
+    desc: Main keynote and technical sessions of IEEE IEDM 2026, covering new results in semiconductor devices,
+      process integration, and modeling.
     tags:
     - papers
     - arch
     - pd
+
+  - name: 'Doulos Webinar: Getting Started with Embedded Linux Security'
+    date: '2026-12-16'
+    week_of: '2026-12-14'
+    date_display: Dec 16, 2026 · online
+    mode: online
+    location: Online
+    url: https://www.doulos.com/events/webinars/getting-started-with-embedded-linux-security/
+    desc: Doulos live webinar on compiler, kernel, and SoC vendor hardware features used to harden embedded
+      Linux systems.
+    tags:
+    - arch
 
   - name: 'EuroCDP Webinar: Open-Source SoC Design from RTL to GDS'
     date: '2026-12-17'
@@ -270,6 +228,34 @@ events:
     - eda
     tentative: true
 
+  # --- Week of Jan 04, 2027 ------------
+  - name: 'SSCS Webinars for Young Excellence: General-Purpose AI Agents for Analog and Mixed-Signal IC
+      Design'
+    date: '2027-01-05'
+    week_of: '2027-01-04'
+    date_display: Jan 05, 2027 · online
+    mode: online
+    location: Online
+    url: https://sscs.ieee.org/event/general-purpose-ai-agents-for-analog-and-mixed-signal-ic-design-w-zhishuai-zhang-sscs-webinars-for-young-excellence/
+    desc: IEEE SSCS webinar from Zhishuai Zhang on applying general-purpose AI agents to analog and mixed-signal
+      IC design.
+    tags:
+    - asic
+    - arch
+    - eda
+
+  - name: 'ISS 2027: SEMI Industry Strategy Symposium'
+    date: '2027-01-10'
+    week_of: '2027-01-04'
+    date_display: Jan 10-13, 2027 · Half Moon Bay, CA
+    mode: local
+    location: The Ritz-Carlton, Half Moon Bay, CA
+    url: https://www.semi.org/en/event/industry-strategy-symposium-iss
+    desc: SEMI's flagship executive gathering on semiconductor industry strategy, market trends, and technology
+      roadmaps.
+    tags:
+    - arch
+
   # --- Week of Feb 01, 2027 ------------
   - name: DesignCon 2027
     date: '2027-02-02'
@@ -278,8 +264,8 @@ events:
     mode: local
     location: Santa Clara Convention Center, Santa Clara, CA
     url: https://www.designcon.com/
-    desc: DesignCon is a leading chip, board, and systems design conference covering high-speed signal
-      integrity, SerDes, and semiconductor packaging.
+    desc: DesignCon is a leading chip, board, and systems design conference covering high-speed signal integrity,
+      SerDes, and semiconductor packaging.
     tags:
     - pd
     - asic
@@ -323,8 +309,8 @@ events:
     mode: local
     location: Hyatt Regency Santa Clara, Santa Clara, CA
     url: https://dvcon.org
-    desc: The Design and Verification Conference, focused on RTL design and functional verification
-      methodologies like UVM and formal.
+    desc: The Design and Verification Conference, focused on RTL design and functional verification methodologies
+      like UVM and formal.
     tags:
     - rtl
     - verif
@@ -339,8 +325,8 @@ events:
     mode: local
     location: Santa Clara Convention Center, Santa Clara, CA
     url: https://chipletsummit.com/
-    desc: Chiplet Summit is a premier event focused on chiplet design, packaging, and heterogeneous
-      integration for next-generation semiconductor systems.
+    desc: Chiplet Summit is a premier event focused on chiplet design, packaging, and heterogeneous integration
+      for next-generation semiconductor systems.
     tags:
     - pd
     - asic
@@ -354,8 +340,8 @@ events:
     mode: local
     location: San Jose Convention Center, San Jose, CA
     url: https://dac.com/2027
-    desc: The Design Automation Conference, the largest EDA and systems-design event spanning RTL,
-      verification, and physical design.
+    desc: The Design Automation Conference, the largest EDA and systems-design event spanning RTL, verification,
+      and physical design.
     tags:
     - rtl
     - pd
@@ -371,7 +357,7 @@ events:
     mode: local
     location: Stanford University, Stanford, CA
     url: https://hotchips.org/
-    desc: The annual Hot Chips symposium on high-performance processor and system architecture; official
+    desc: The annual Hot Chips symposium on high-performance processor and system architecture. Official
       2027 dates not yet confirmed.
     tags:
     - arch
